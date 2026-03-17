@@ -1,0 +1,73 @@
+Module 1: Python Basics — Quiz
+(Each question has one correct option.)
+
+Q1. Which of the following is the main reason Python dominates AI/ML and GenAI work?
+   1. It is the fastest compiled language for numerical computing
+   2. It has a huge ecosystem of AI/ML and data libraries like NumPy, pandas, and PyTorch
+   3. It can only be used inside Jupyter Notebooks
+   4. It automatically writes production code from natural language
+   Answer: 2. It has a huge ecosystem of AI/ML and data libraries like NumPy, pandas, and PyTorch
+
+Q2. In a Jupyter Notebook, what is a *cell*?
+   1. A separate Python installation
+   2. A single executable unit that can contain code or Markdown text
+   3. A file that stores Python packages
+   4. A special function for connecting to GenAI APIs
+   Answer: 2. A single executable unit that can contain code or Markdown text
+
+Q3. Which line correctly creates a string variable in Python?
+   1. project_name := Customer Support GenAI Pilot
+   2. string project_name = 'Customer Support GenAI Pilot'
+   3. project_name = 'Customer Support GenAI Pilot'
+   4. let project_name = 'Customer Support GenAI Pilot'
+   Answer: 3. project_name = 'Customer Support GenAI Pilot'
+
+Q4. What is the result of the expression 25 / 5 in Python 3?
+   1. 5
+   2. 5.0
+   3. '5'
+   4. An error, because both operands are integers
+   Answer: 2. 5.0
+
+Q5. Which statement best describes an if/elif/else block?
+   1. It is used only for looping over lists
+   2. It chooses exactly one of several possible code paths based on conditions
+   3. It defines a reusable piece of code with a name
+   4. It is the only way to import libraries in Python
+   Answer: 2. It chooses exactly one of several possible code paths based on conditions
+
+Q6. Which loop would you typically use to iterate over a list of GenAI use cases?
+   1. if loop
+   2. switch loop
+   3. for loop
+   4. case loop
+   Answer: 3. for loop
+
+Q7. What is the main advantage of putting repeated logic into a function?
+   1. It makes the code run significantly faster in all cases
+   2. It reduces code duplication and makes the intent easier to understand
+   3. It prevents syntax errors from occurring
+   4. It automatically deploys the code to production environments
+   Answer: 2. It reduces code duplication and makes the intent easier to understand
+
+Q8. Which data structure is best for representing a JSON-style GenAI request body in Python?
+   1. list
+   2. tuple
+   3. set
+   4. dictionary
+   Answer: 4. dictionary
+
+Q9. Consider the code: `message = '  Hello  '.strip().lower()`. What is the final value of `message`?
+   1. '  hello  '
+   2. 'HELLO'
+   3. 'hello'
+   4. 'Hello'
+   Answer: 3. 'hello'
+
+Q10. Why are virtual environments (venv) useful in Python projects?
+   1. They automatically generate Jupyter Notebooks from code
+   2. They allow each project to have its own isolated set of package versions
+   3. They make Python code run on mobile phones without changes
+   4. They are required to use if/else and loops
+   Answer: 2. They allow each project to have its own isolated set of package versions
+
